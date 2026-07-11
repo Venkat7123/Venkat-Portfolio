@@ -615,7 +615,7 @@ export function ProjectDetailPage({ project, onBack }: ProjectDetailPageProps) {
             </SectionTitle>
 
             <div className="grid grid-cols-1 md:grid-cols-5 gap-3 relative">
-              {solutionSteps.map((step, idx) => (
+              {solutionSteps.map((step: { name: string; desc: string }, idx: number) => (
                 <React.Fragment key={step.name}>
                   <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
@@ -672,7 +672,7 @@ export function ProjectDetailPage({ project, onBack }: ProjectDetailPageProps) {
             </SectionTitle>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', width: '100%' }}>
-              {architectureLayers.map((layer, idx) => (
+              {architectureLayers.map((layer: { layer: string; tech: string }, idx: number) => (
                 <React.Fragment key={layer.layer}>
                   <motion.div
                     initial={{ opacity: 0, x: -15 }}
@@ -721,7 +721,7 @@ export function ProjectDetailPage({ project, onBack }: ProjectDetailPageProps) {
             </SectionTitle>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {contributions.map((contr, i) => (
+              {contributions.map((contr: { title: string; desc: string }, i: number) => (
                 <motion.div
                   key={i}
                   initial={{ opacity: 0, scale: 0.96 }}
@@ -837,7 +837,7 @@ export function ProjectDetailPage({ project, onBack }: ProjectDetailPageProps) {
             </SectionTitle>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              {lessons.map((lesson, idx) => (
+              {lessons.map((lesson: { title: string; desc: string }, idx: number) => (
                 <motion.div
                   key={idx}
                   initial={{ opacity: 0, y: 15 }}
